@@ -1,1 +1,27 @@
-Welcome to the neighborhood-noise wiki!
+Welcome to the Neighborhood Noise Wiki
+
+URLS BELOW
+
+
+
+## What is Neighborhood Noise?
+
+**Project Name**: Neighborhood Noise
+
+**Objectives**:
+Our objective is to let users easily find local musicians and support their local community by attending gigs. 
+
+**Description**:
+Neighborhood Noise is an app that lets local bands post their gigs to a vibrant community. It also allows users to view any gigs that bands are playing at that are in their area.
+
+**Main Features**:
+- Finding bands via location
+- Following bands 
+- Seeing band posts
+
+**Technologies**:
+
+- Flutterflow
+- Firebase
+- Firestore
+- Dart
