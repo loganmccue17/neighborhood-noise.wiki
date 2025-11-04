@@ -1,1 +1,1 @@
-//
+![DatabaseSchema](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Database%20Schema.drawio.png)
