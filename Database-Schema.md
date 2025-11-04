@@ -64,3 +64,43 @@
    "location": "[0° N, 0° E]"
 }
 ```
+
+# Fields and Data Types
+
+## ProfileData
+- Document Field Details
+  - **birthday (date):** holds the users birthday
+  - **location (string):** holds the location name of the user just town name
+  - **name (string):** holds the name of the user
+  - **nickname (string):** contains a users nickname if they have one
+## users
+- Document Field Details
+  - **createdtime (datetime):** time logged when this document was first created
+  - **email (string):** email of user to be used during authentication 
+  - **followedbands (array):** holds an array of references to bands the user is following
+  - **hasBand (bool):** boolean if the user has a band or not
+  - **photo_url (string):** url to the users profile photo
+  - **profile_reference (reference):** a reference to the users profile document
+  - **liked_posts (array):** holds an array of posts the user liked
+  - **users_band (reference):** if the user has a band this will hold a reference to that band the user is a part of
+## band
+- Document Field Details
+  - **bandMembers (array):** an array that holds references to user documents that are members of the band
+  - **bandName (string):** contains the bands name
+  - **bandPhotoUrl (string):** contains the bands profile photo url
+  - **genre (string):** the genre of the band
+  - **location (string):** the location the band is from, this is a string of an address or town
+  - **posts (array):** an array of post documents that this band has created
+  - **gigs (array):** an array of gig documents that this band has created
+## posts
+- Document Field Details
+  - **bandPostedName (string):** name of the band that created this post
+  - **description (string):** description of the post 
+  - **imageURL (string):** url of any images contained in the post
+  - **numberOfLikes (int):** amount of likes this post has received in total
+  - **postedByBand (reference):** reference to the band document that created this post
+## gigs
+- Document Field Details
+  - **band_posted (reference):** reference to the band document that created this gig
+  - **description (string):** description of the gig being posted
+  - **location (string):** location details of where the gig is going to be located
