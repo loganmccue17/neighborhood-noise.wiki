@@ -1,6 +1,7 @@
 Welcome to the Neighborhood Noise Wiki
 
 [Database-Schema](https://github.com/loganmccue17/neighborhood-noise/wiki/Database-Schema)
+[Architecture](https://github.com/loganmccue17/neighborhood-noise/wiki/Architecture)
 
 
 
