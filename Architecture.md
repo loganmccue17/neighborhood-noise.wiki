@@ -1,6 +1,6 @@
 # Architecture
 
-// Insert Diagram Here
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Architecture.drawio.png)
 
 ## Frontend Architecture
 
