@@ -1,4 +1,4 @@
-![DatabaseSchema](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Database%20Schema.drawio(2).png)
+![DatabaseSchema](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Database%20Schema.drawio.png)
 
 # Collections and Documents
 
@@ -9,6 +9,7 @@
 {
    "birthday": "October 14, 2025 at 12:00:00 AM UTC-4",
    "location": "Richmond",
+   "longlatcoords": [lat, long],
    "name": "Logan",
    "nickname": "Log" 
 }
@@ -71,6 +72,7 @@
 - Document Field Details
   - **birthday (date):** holds the users birthday
   - **location (string):** holds the location name of the user just town name
+  - **longlatcoords (long lat array):** holds an array of the long lat coordinates for the pin functionality
   - **name (string):** holds the name of the user
   - **nickname (string):** contains a users nickname if they have one
 ## users
