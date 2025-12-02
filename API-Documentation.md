@@ -2,12 +2,12 @@
 This page provides information regarding the API's our app uses and the required info each api needs to function. 
 # API Endpoints
 
-### **Google Maps API**
+## **Google Maps API**
 
-Geocoding
+### Geocoding
 
 **Full Path**
-https://maps.googleapis.com/maps/api/geocode/json?address=[add]&key=[keyinput]
+```https://maps.googleapis.com/maps/api/geocode/json?address=[add]&key=[keyinput]```
 
 **Request Method**
 GET
@@ -164,4 +164,26 @@ Example Output
 }
 ```
 
-- Pins
+### Pins
+
+**Full Path**
+```https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=maps,marker```
+
+**Request Method**
+GET
+
+**Purpose**
+To show a map of the nearby gigs that bands are hosting, it is also used to show pins on the map to make the gigs viewable by the user
+
+**Request Format**
+
+- Headers: None
+- Footers: None
+
+**Response Format**
+
+- Body
+  - It returns a map html object that is stored in a container on flutterflow
+
+
+
