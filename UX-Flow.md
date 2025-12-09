@@ -4,3 +4,27 @@ The purpose of this section is to explain how our apps UI works and the flow of 
 # Wireframes
 
 ![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Screenshot%202025-12-09%20120054.png)
+
+
+## App Screens (Did not display above because flutterflow not able to render them)
+
+### Signup Screen
+
+### Login Screen
+
+### Profile Creation
+
+### Band Creation 
+
+### Create Post
+
+### Home Page
+
+### Map Page
+
+### No Existing Band Page
+
+### NPS Page
+
+### Profile Page
+
