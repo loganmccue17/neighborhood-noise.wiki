@@ -9,26 +9,46 @@ The purpose of this section is to explain how our apps UI works and the flow of 
 ## App Screens (Did not display above because flutterflow not able to render them)
 
 ### Signup Screen
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/signuppage.png)
 
 ### Login Screen
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/loginpage.png)
 
 ### Profile Creation
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/profilecreationpage.png)
 
 ### Band Creation 
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/bandcreation.png)
+
+### Band Profile Edit
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/Bandprofileedit.png)
+
+### Band Profile Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/bandprofilepage.png)
+
+### View Only Band Profile Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/bandprofilepage_read.png)
 
 ### Create Post
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/createpost.png)
 
 ### Home Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/homepage.png)
 
 ### Map Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/mappage.png)
 
 ### No Existing Band Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/noexistingbandpage.png)
 
 ### NPS Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/npspage.png)
 
 ### Profile Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/profilepage.png)
 
 ### Search Page
-
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/searchpage.png)
 ### Expanded Gig Page
+![alt](https://github.com/loganmccue17/neighborhood-noise/blob/main/docs/images/expandedgigpage.png)
 
