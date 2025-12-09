@@ -28,3 +28,7 @@ The purpose of this section is to explain how our apps UI works and the flow of 
 
 ### Profile Page
 
+### Search Page
+
+### Expanded Gig Page
+
