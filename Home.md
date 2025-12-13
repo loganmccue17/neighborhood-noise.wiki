@@ -5,6 +5,7 @@ Welcome to the Neighborhood Noise Wiki
 - [Metrics](https://github.com/loganmccue17/neighborhood-noise/wiki/Metrics)
 - [UX Flow](https://github.com/loganmccue17/neighborhood-noise/wiki/UX-Flow)
 - [Backend Services](https://github.com/loganmccue17/neighborhood-noise/wiki/Backend-Services)
+- [API Documentation](https://github.com/loganmccue17/neighborhood-noise/wiki/API-Documentation)
 
 
 
